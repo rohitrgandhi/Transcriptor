@@ -1,0 +1,23 @@
+# requirements.txt — YouTube Transcript Analyzer (GPT-4o Edition)
+# ─────────────────────────────────────────────────────────────────
+# Install everything at once by running:
+#   pip install -r requirements.txt
+# ─────────────────────────────────────────────────────────────────
+
+# youtube-transcript-api → Downloads captions from YouTube
+# No YouTube API key needed for public videos!
+youtube-transcript-api==0.6.2
+
+# openai → Official Python SDK for ChatGPT (GPT-4o)
+# Get your key at: https://platform.openai.com/api-keys
+openai>=1.30.0
+
+# python-dotenv → Reads your .env file so your API key stays hidden
+# This is what keeps your key OFF GitHub!
+python-dotenv>=1.0.0
+
+# flask → Lightweight Python web server (powers the web UI)
+flask>=3.0.0
+
+# flask-cors → Allows the browser to talk to the Flask server
+flask-cors>=4.0.0
