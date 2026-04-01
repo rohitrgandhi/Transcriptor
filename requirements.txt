@@ -6,7 +6,7 @@
 
 # youtube-transcript-api → Downloads captions from YouTube
 # No YouTube API key needed for public videos!
-youtube-transcript-api==0.6.2
+youtube-transcript-api>=0.6.20
 
 # openai → Official Python SDK for ChatGPT (GPT-4o)
 # Get your key at: https://platform.openai.com/api-keys
